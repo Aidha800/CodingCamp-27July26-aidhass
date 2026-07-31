@@ -453,3 +453,11 @@ body {
     width: 100%;
   }
 }
+/* ============================================================
+   Global Utilities
+============================================================ */
+
+/* Ensure the HTML hidden attribute always takes precedence */
+[hidden] {
+  display: none !important;
+}

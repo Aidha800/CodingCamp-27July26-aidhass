@@ -1,0 +1,335 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Project scaffold — folder structure and empty files": [
+      {
+        "executionId": "e4140255-0d34-46d2-b51c-efccfb8f5897",
+        "chatSessionId": "sess_7467500b-383f-4c50-9167-e03a4b2076ba",
+        "timestamp": 1785418558833
+      },
+      {
+        "executionId": "e4140255-0d34-46d2-b51c-efccfb8f5897",
+        "chatSessionId": "sess_7467500b-383f-4c50-9167-e03a4b2076ba",
+        "timestamp": 1785418632695
+      }
+    ],
+    "2.1 Write the complete `index.html` using the exact skeleton from the design document": [
+      {
+        "executionId": "568b88c8-3da6-481d-9d8e-4d54e2b22522",
+        "chatSessionId": "sess_91d2bc66-9c74-4278-95fc-18c675d20979",
+        "timestamp": 1785418982532
+      },
+      {
+        "executionId": "568b88c8-3da6-481d-9d8e-4d54e2b22522",
+        "chatSessionId": "sess_91d2bc66-9c74-4278-95fc-18c675d20979",
+        "timestamp": 1785419047015
+      }
+    ],
+    "2. HTML document — full index.html skeleton": [
+      {
+        "executionId": "568b88c8-3da6-481d-9d8e-4d54e2b22522",
+        "chatSessionId": "sess_91d2bc66-9c74-4278-95fc-18c675d20979",
+        "timestamp": 1785419047183
+      }
+    ],
+    "3. CSS — all 10 sections in styles.css": [
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785419098697
+      },
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785420015827
+      }
+    ],
+    "3.1 Section 1 — Design Tokens": [
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785419104684
+      },
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785419973509
+      }
+    ],
+    "3.2 Section 2 — Reset": [
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785419109431
+      },
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785419977750
+      }
+    ],
+    "3.3 Section 3 — Layout": [
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785419114073
+      },
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785419982181
+      }
+    ],
+    "3.4 Section 4 — Greeting": [
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785419119297
+      },
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785419987574
+      }
+    ],
+    "3.5 Section 5 — Timer": [
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785419123713
+      },
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785419992968
+      }
+    ],
+    "3.6 Section 6 — To-Do": [
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785419130102
+      },
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785419998006
+      }
+    ],
+    "3.7 Section 7 — Links": [
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785419134280
+      },
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785420002599
+      }
+    ],
+    "3.8 Section 8 — Forms": [
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785419138542
+      },
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785420006944
+      }
+    ],
+    "3.9 Section 9 — Utilities": [
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785419142641
+      },
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785420011323
+      }
+    ],
+    "3.10 Section 10 — Responsive": [
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785419148837
+      },
+      {
+        "executionId": "68173fb1-3360-410c-b2c7-b02410a12712",
+        "chatSessionId": "sess_d900d7c3-588e-407f-bd6a-5af32f3c03fa",
+        "timestamp": 1785420015710
+      }
+    ],
+    "4. StorageModule — localStorage abstraction": [
+      {
+        "executionId": "d770fcf5-0143-40ef-a91d-26181751aa7c",
+        "chatSessionId": "sess_8d5d499b-819a-40c9-b6d4-c2a3332e7eff",
+        "timestamp": 1785420160708
+      },
+      {
+        "executionId": "d770fcf5-0143-40ef-a91d-26181751aa7c",
+        "chatSessionId": "sess_8d5d499b-819a-40c9-b6d4-c2a3332e7eff",
+        "timestamp": 1785420253962
+      }
+    ],
+    "5.1 Implement `GreetingModule` in `js/app.js`": [
+      {
+        "executionId": "d5e911d8-ddf7-4533-af8a-172232e77f5e",
+        "chatSessionId": "sess_9b5eec34-42a8-4c81-9ac8-06c40f6377e0",
+        "timestamp": 1785420357054
+      },
+      {
+        "executionId": "d5e911d8-ddf7-4533-af8a-172232e77f5e",
+        "chatSessionId": "sess_9b5eec34-42a8-4c81-9ac8-06c40f6377e0",
+        "timestamp": 1785420537632
+      }
+    ],
+    "5. GreetingModule — clock, date, and greeting message": [
+      {
+        "executionId": "d5e911d8-ddf7-4533-af8a-172232e77f5e",
+        "chatSessionId": "sess_9b5eec34-42a8-4c81-9ac8-06c40f6377e0",
+        "timestamp": 1785420537776
+      }
+    ],
+    "6. TimerModule — Pomodoro countdown": [
+      {
+        "executionId": "90d8c231-3a59-43b1-9cae-c9bd18510ecf",
+        "chatSessionId": "sess_d3c96427-c3a3-4756-b7a7-e8fbba1e839a",
+        "timestamp": 1785420602003
+      },
+      {
+        "executionId": "90d8c231-3a59-43b1-9cae-c9bd18510ecf",
+        "chatSessionId": "sess_d3c96427-c3a3-4756-b7a7-e8fbba1e839a",
+        "timestamp": 1785420793709
+      }
+    ],
+    "6.1 Implement `TimerModule` in `js/app.js`": [
+      {
+        "executionId": "90d8c231-3a59-43b1-9cae-c9bd18510ecf",
+        "chatSessionId": "sess_d3c96427-c3a3-4756-b7a7-e8fbba1e839a",
+        "timestamp": 1785420793453
+      }
+    ],
+    "7.1 Implement `validateTaskDesc` and `createTask` helpers in `TaskModule`": [
+      {
+        "executionId": "2ee5c9e5-5c8c-494f-87ce-bae4927c1ad5",
+        "chatSessionId": "sess_9aca755f-80ce-472a-b059-2c7d02aef2d2",
+        "timestamp": 1785420899965
+      },
+      {
+        "executionId": "2ee5c9e5-5c8c-494f-87ce-bae4927c1ad5",
+        "chatSessionId": "sess_9aca755f-80ce-472a-b059-2c7d02aef2d2",
+        "timestamp": 1785421170887
+      }
+    ],
+    "7.3 Implement `addTask`, `updateTask`, `toggleTask`, `deleteTask` in `TaskModule`": [
+      {
+        "executionId": "2ee5c9e5-5c8c-494f-87ce-bae4927c1ad5",
+        "chatSessionId": "sess_9aca755f-80ce-472a-b059-2c7d02aef2d2",
+        "timestamp": 1785420905004
+      },
+      {
+        "executionId": "2ee5c9e5-5c8c-494f-87ce-bae4927c1ad5",
+        "chatSessionId": "sess_9aca755f-80ce-472a-b059-2c7d02aef2d2",
+        "timestamp": 1785421175426
+      }
+    ],
+    "7.7 Implement `render` (private) and `init` for `TaskModule`": [
+      {
+        "executionId": "2ee5c9e5-5c8c-494f-87ce-bae4927c1ad5",
+        "chatSessionId": "sess_9aca755f-80ce-472a-b059-2c7d02aef2d2",
+        "timestamp": 1785420909166
+      },
+      {
+        "executionId": "2ee5c9e5-5c8c-494f-87ce-bae4927c1ad5",
+        "chatSessionId": "sess_9aca755f-80ce-472a-b059-2c7d02aef2d2",
+        "timestamp": 1785421180463
+      }
+    ],
+    "7. TaskModule — task CRUD, validation, and rendering": [
+      {
+        "executionId": "2ee5c9e5-5c8c-494f-87ce-bae4927c1ad5",
+        "chatSessionId": "sess_9aca755f-80ce-472a-b059-2c7d02aef2d2",
+        "timestamp": 1785421180594
+      }
+    ],
+    "8.1 Implement `validateLink` and `createLink` helpers in `LinkModule`": [
+      {
+        "executionId": "a84806bd-32ec-4507-86cb-642c29f1fcf0",
+        "chatSessionId": "sess_f6c8ed97-365c-4e22-8671-1c17c8a8371b",
+        "timestamp": 1785421400863
+      },
+      {
+        "executionId": "a84806bd-32ec-4507-86cb-642c29f1fcf0",
+        "chatSessionId": "sess_f6c8ed97-365c-4e22-8671-1c17c8a8371b",
+        "timestamp": 1785421539863
+      }
+    ],
+    "8.3 Implement `addLink`, `deleteLink`, `render` (private), and `init` for `LinkModule`": [
+      {
+        "executionId": "a84806bd-32ec-4507-86cb-642c29f1fcf0",
+        "chatSessionId": "sess_f6c8ed97-365c-4e22-8671-1c17c8a8371b",
+        "timestamp": 1785421405903
+      },
+      {
+        "executionId": "a84806bd-32ec-4507-86cb-642c29f1fcf0",
+        "chatSessionId": "sess_f6c8ed97-365c-4e22-8671-1c17c8a8371b",
+        "timestamp": 1785421545354
+      }
+    ],
+    "8. LinkModule — quick-link CRUD, validation, and rendering": [
+      {
+        "executionId": "a84806bd-32ec-4507-86cb-642c29f1fcf0",
+        "chatSessionId": "sess_f6c8ed97-365c-4e22-8671-1c17c8a8371b",
+        "timestamp": 1785421545486
+      }
+    ],
+    "9.1 Write the browser compatibility check at the top of `js/app.js`": [
+      {
+        "executionId": "a26a1101-496e-487c-a18d-0d4740092a15",
+        "chatSessionId": "sess_c966121e-d2d7-4f78-9765-f42b80febc45",
+        "timestamp": 1785421706212
+      },
+      {
+        "executionId": "a26a1101-496e-487c-a18d-0d4740092a15",
+        "chatSessionId": "sess_c966121e-d2d7-4f78-9765-f42b80febc45",
+        "timestamp": 1785421890130
+      }
+    ],
+    "9.2 Write the `DOMContentLoaded` init block": [
+      {
+        "executionId": "a26a1101-496e-487c-a18d-0d4740092a15",
+        "chatSessionId": "sess_c966121e-d2d7-4f78-9765-f42b80febc45",
+        "timestamp": 1785421710545
+      },
+      {
+        "executionId": "a26a1101-496e-487c-a18d-0d4740092a15",
+        "chatSessionId": "sess_c966121e-d2d7-4f78-9765-f42b80febc45",
+        "timestamp": 1785421894591
+      }
+    ],
+    "9. Bootstrap / init block — compatibility check and module wiring": [
+      {
+        "executionId": "a26a1101-496e-487c-a18d-0d4740092a15",
+        "chatSessionId": "sess_c966121e-d2d7-4f78-9765-f42b80febc45",
+        "timestamp": 1785421894912
+      }
+    ],
+    "10. Final checkpoint — verify correctness and cross-browser readiness": [
+      {
+        "executionId": "bf3f0e24-6282-41d2-8dfc-4b200ad327bb",
+        "chatSessionId": "sess_f3c425ba-7804-4cac-bd38-1892acd78c5e",
+        "timestamp": 1785422018125
+      },
+      {
+        "executionId": "bf3f0e24-6282-41d2-8dfc-4b200ad327bb",
+        "chatSessionId": "sess_f3c425ba-7804-4cac-bd38-1892acd78c5e",
+        "timestamp": 1785422214804
+      }
+    ]
+  }
+}
